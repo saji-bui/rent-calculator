@@ -1,2 +1,2 @@
 # rent-calculator
-A simple Python program to calculate monthly rent, food, and electricity expenses per person.
+A simple Python-based rent calculator that helps calculate and divide monthly shared flat expenses, including rent, food, and electricity bills, among all residents.
